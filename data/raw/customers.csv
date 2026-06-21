@@ -1,0 +1,6 @@
+customer_id,name,email,city
+1,John Doe,john@gmail.com,Delhi
+2,Alice Smith,alice@gmail.com,Mumbai
+3,Bob,bobgmail.com,Bangalore
+4,,missing@gmail.com,Pune
+4,,missing@gmail.com,Pune

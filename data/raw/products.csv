@@ -1,0 +1,8 @@
+product_id,product_name,category,price
+1,Laptop,Electronics,45000
+2,Phone,Electronics,25000
+3,Shirt,Apparel,1500
+4,,Electronics,abc
+5,Shoes,Apparel,2000
+5,Sandals,Apparel,1800
+6,Watch,Accessories,-500

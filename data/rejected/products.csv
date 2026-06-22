@@ -1,0 +1,4 @@
+product_id,product_name,category,price,rejection_reason
+4,,Electronics,abc,missing_value:product_name; invalid_number:price
+5,Sandals,Apparel,1800,duplicate_product_id
+6,Watch,Accessories,-500,non_positive_number:price

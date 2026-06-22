@@ -1,0 +1,7 @@
+order_id,customer_id,product_id,quantity,order_date,rejection_reason
+3,999,1,1,2024-03-10,invalid_foreign_key:customer_id
+4,1,888,1,2024-03-15,invalid_foreign_key:product_id
+5,3,3,0,2024-04-01,non_positive_integer:quantity; invalid_foreign_key:customer_id
+6,4,4,,2024-04-10,missing_value:quantity; invalid_foreign_key:customer_id; invalid_foreign_key:product_id
+7,2,2,1,not-a-date,invalid_date:order_date
+8,1,1,1,2024-05-02,duplicate_order_id

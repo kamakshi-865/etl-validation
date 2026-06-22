@@ -1,0 +1,4 @@
+customer_id,name,email,city,rejection_reason
+3,Bob,bobgmail.com,Bangalore,invalid_email_format
+4,,missing@gmail.com,Pune,missing_value:name
+4,,missing@gmail.com,Pune,missing_value:name; duplicate_customer_id
